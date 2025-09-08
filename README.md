@@ -1,4 +1,4 @@
-### Hi, I'm Efe Arda Arıç 👋  
+### Hi, I'm Efe Arda Arıç 
 **Mobile Developer** | **ML Enthusiast** | **Indie Game Hobbyist**
 
 I build mobile apps with a focus on clean design and smooth user experience.  
