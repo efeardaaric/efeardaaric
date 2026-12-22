@@ -1,0 +1,816 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 516" width="1280" height="516" role="img">
+<title>U.S. Treasury yields and the 10-year minus 2-year spread, 2021–2025</title>
+<desc>Monthly averages from FRED. The spread was negative from July 2022 to August 2024 and ended December 2025 at plus 64 basis points.</desc>
+<style>
+text {font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+.heading {font-family:'Helvetica Neue',Arial,sans-serif;font-weight:600}
+@media (prefers-reduced-motion:no-preference) {
+  .frame {animation:month 33s steps(1,end) infinite}
+}
+@keyframes month {0%{opacity:1} 1.6666666666666667%,100%{opacity:0}}
+</style>
+<rect width="1280" height="516" fill="#0d1419" rx="20"/>
+<text x="45" y="59" font-size="34" fill="#eff4f3" text-anchor="start" class="heading">U.S. Treasury yields</text>
+<text x="921" y="57" font-size="19" fill="#a3b6bf" text-anchor="end" letter-spacing="1.5">MONTHLY  /  2021 – 2025</text>
+<path d="M966 40V474M1008 290H1230" stroke="#31424a" stroke-width="1.5"/>
+<text x="69" y="292" font-size="18" fill="#a3b6bf" text-anchor="end" >0%</text><path d="M83 285H923" stroke="#293940"/>
+<text x="69" y="256" font-size="18" fill="#a3b6bf" text-anchor="end" >1%</text><path d="M83 249H923" stroke="#293940"/>
+<text x="69" y="220" font-size="18" fill="#a3b6bf" text-anchor="end" >2%</text><path d="M83 213H923" stroke="#293940"/>
+<text x="69" y="184" font-size="18" fill="#a3b6bf" text-anchor="end" >3%</text><path d="M83 177H923" stroke="#293940"/>
+<text x="69" y="148" font-size="18" fill="#a3b6bf" text-anchor="end" >4%</text><path d="M83 141H923" stroke="#293940"/>
+<text x="69" y="112" font-size="18" fill="#a3b6bf" text-anchor="end" >5%</text><path d="M83 105H923" stroke="#293940"/>
+<path d="M83 88V457" stroke="#33424b" stroke-dasharray="4 6"/><text x="167" y="487" font-size="20" fill="#a3b6bf" text-anchor="middle" >2021</text>
+<path d="M251 88V457" stroke="#33424b" stroke-dasharray="4 6"/><text x="335" y="487" font-size="20" fill="#a3b6bf" text-anchor="middle" >2022</text>
+<path d="M419 88V457" stroke="#33424b" stroke-dasharray="4 6"/><text x="503" y="487" font-size="20" fill="#a3b6bf" text-anchor="middle" >2023</text>
+<path d="M587 88V457" stroke="#33424b" stroke-dasharray="4 6"/><text x="671" y="487" font-size="20" fill="#a3b6bf" text-anchor="middle" >2024</text>
+<path d="M755 88V457" stroke="#33424b" stroke-dasharray="4 6"/><text x="839" y="487" font-size="20" fill="#a3b6bf" text-anchor="middle" >2025</text>
+<path d="M90 246.12 L104 239.64 L118 227.04 L132 225.96 L146 226.68 L160 230.28 L174 237.48 L188 238.92 L202 235.68 L216 228.12 L230 228.84 L244 232.08 L258 221.64 L272 215.52 L286 208.32 L300 186 L314 180.6 L328 171.96 L342 180.6 L356 180.6 L370 158.28 L384 141.72 L398 144.96 L412 154.68 L426 157.92 L440 150 L454 153.24 L468 160.44 L482 156.48 L496 150 L510 144.6 L524 134.88 L538 127.32 L552 112.2 L566 123 L580 140.28 L594 138.84 L608 133.44 L622 133.44 L636 121.56 L650 123.72 L664 129.84 L678 132 L692 145.68 L706 151.08 L720 137.4 L734 128.04 L748 126.96 L762 118.32 L776 124.8 L790 130.92 L804 130.92 L818 125.88 L832 127.32 L846 126.96 L860 131.64 L874 136.68 L888 138.84 L902 137.76 L916 135.96" stroke="#89e4d4" stroke-width="4" stroke-linejoin="round" fill="none"/>
+<path d="M90 280.32 L104 280.68 L118 279.6 L132 279.24 L146 279.24 L160 277.8 L174 277.08 L188 277.08 L202 276.36 L216 270.96 L230 266.64 L244 260.52 L258 249.72 L272 233.16 L286 216.24 L300 193.56 L314 190.68 L328 177 L342 175.56 L356 168 L370 146.04 L384 127.32 L398 123 L412 130.56 L426 133.44 L440 121.92 L454 130.2 L468 140.28 L482 136.32 L496 117.96 L510 111.12 L524 108.6 L538 104.28 L552 102.48 L566 109.32 L580 124.44 L594 129.48 L608 121.56 L622 119.76 L636 109.68 L650 110.04 L664 114.36 L678 123 L692 142.08 L706 154.68 L720 142.08 L734 131.64 L748 132.72 L762 131.28 L776 133.44 L790 142.08 L804 148.92 L818 143.88 L832 144.96 L846 145.32 L860 151.8 L874 156.48 L888 158.28 L902 157.2 L916 159" stroke="#ffcb70" stroke-width="4" stroke-linejoin="round" fill="none"/>
+<text x="87" y="326" font-size="17" fill="#a3b6bf" text-anchor="start" letter-spacing="1">10Y − 2Y SPREAD   /   BASIS POINTS</text>
+<text x="69" y="368" font-size="17" fill="#a3b6bf" text-anchor="end" >+100</text><path d="M83 362H923" stroke="#26353e"/>
+<text x="69" y="415" font-size="17" fill="#a3b6bf" text-anchor="end" >0</text><path d="M83 409H923" stroke="#71848f"/>
+<text x="69" y="462" font-size="17" fill="#a3b6bf" text-anchor="end" >-100</text><path d="M83 456H923" stroke="#26353e"/>
+<rect x="85" y="364.35" width="10" height="44.65" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="99" y="355.42" width="10" height="53.58" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="113" y="340.38" width="10" height="68.61999999999999" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="127" y="339.44" width="10" height="69.56" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="141" y="340.38" width="10" height="68.61999999999999" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="155" y="346.96" width="10" height="62.04" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="169" y="357.3" width="10" height="51.699999999999996" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="183" y="359.18" width="10" height="49.82" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="197" y="355.89" width="10" height="53.11" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="211" y="353.07" width="10" height="55.93" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="225" y="359.65" width="10" height="49.349999999999994" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="239" y="371.87" width="10" height="37.129999999999995" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="253" y="372.34" width="10" height="36.66" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="267" y="385.97" width="10" height="23.029999999999998" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="281" y="398.66" width="10" height="10.34" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="295" y="399.13" width="10" height="9.87" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="309" y="395.84" width="10" height="13.16" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="323" y="402.42" width="10" height="6.58" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="337" y="409" width="10" height="6.58" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="351" y="409" width="10" height="16.45" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="365" y="409" width="10" height="15.979999999999999" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="379" y="409" width="10" height="18.799999999999997" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="393" y="409" width="10" height="28.669999999999998" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="407" y="409" width="10" height="31.49" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="421" y="409" width="10" height="31.959999999999997" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="435" y="409" width="10" height="36.66" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="449" y="409" width="10" height="30.08" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="463" y="409" width="10" height="26.32" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="477" y="409" width="10" height="26.32" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="491" y="409" width="10" height="41.83" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="505" y="409" width="10" height="43.71" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="519" y="409" width="10" height="34.309999999999995" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="533" y="409" width="10" height="30.08" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="547" y="409" width="10" height="12.69" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="561" y="409" width="10" height="17.86" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="575" y="409" width="10" height="20.68" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="589" y="409" width="10" height="12.219999999999999" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="603" y="409" width="10" height="15.51" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="617" y="409" width="10" height="17.86" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="631" y="409" width="10" height="15.51" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="645" y="409" width="10" height="17.86" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="659" y="409" width="10" height="20.209999999999997" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="673" y="409" width="10" height="11.75" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="687" y="409" width="10" height="4.699999999999999" rx="1.5" fill="#ff907c" opacity=".76"/>
+<rect x="701" y="404.3" width="10" height="4.699999999999999" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="715" y="402.89" width="10" height="6.109999999999999" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="729" y="404.3" width="10" height="4.699999999999999" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="743" y="401.48" width="10" height="7.52" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="757" y="392.08" width="10" height="16.919999999999998" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="771" y="397.72" width="10" height="11.28" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="785" y="394.43" width="10" height="14.569999999999999" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="799" y="385.5" width="10" height="23.5" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="813" y="385.5" width="10" height="23.5" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="827" y="385.97" width="10" height="23.029999999999998" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="841" y="385.03" width="10" height="23.97" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="855" y="382.68" width="10" height="26.32" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="869" y="383.15" width="10" height="25.849999999999998" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="883" y="383.62" width="10" height="25.38" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="897" y="383.62" width="10" height="25.38" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<rect x="911" y="378.92" width="10" height="30.08" rx="1.5" fill="#89e4d4" opacity=".76"/>
+<text x="1008" y="111" font-size="19" fill="#89e4d4" text-anchor="start" >10-YEAR</text>
+<text x="1008" y="205" font-size="19" fill="#ffcb70" text-anchor="start" >2-YEAR</text>
+<text x="1008" y="344" font-size="19" fill="#a3b6bf" text-anchor="start" >10Y − 2Y</text>
+<g class="frame" opacity="0" style="animation-delay:-32.45s">
+    <rect x="83" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M90 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="90" cy="246.12" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="90" cy="280.32" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="85" y="364.35" width="10" height="44.65" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >JAN 2021</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >1.08%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >0.13%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+95 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-31.90s">
+    <rect x="97" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M104 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="104" cy="239.64" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="104" cy="280.68" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="99" y="355.42" width="10" height="53.58" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >FEB 2021</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >1.26%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >0.12%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+114 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-31.35s">
+    <rect x="111" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M118 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="118" cy="227.04" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="118" cy="279.6" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="113" y="340.38" width="10" height="68.61999999999999" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >MAR 2021</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >1.61%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >0.15%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+146 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-30.80s">
+    <rect x="125" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M132 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="132" cy="225.96" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="132" cy="279.24" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="127" y="339.44" width="10" height="69.56" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >APR 2021</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >1.64%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >0.16%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+148 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-30.25s">
+    <rect x="139" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M146 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="146" cy="226.68" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="146" cy="279.24" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="141" y="340.38" width="10" height="68.61999999999999" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >MAY 2021</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >1.62%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >0.16%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+146 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-29.70s">
+    <rect x="153" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M160 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="160" cy="230.28" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="160" cy="277.8" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="155" y="346.96" width="10" height="62.04" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >JUN 2021</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >1.52%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >0.20%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+132 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-29.15s">
+    <rect x="167" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M174 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="174" cy="237.48" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="174" cy="277.08" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="169" y="357.3" width="10" height="51.699999999999996" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >JUL 2021</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >1.32%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >0.22%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+110 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-28.60s">
+    <rect x="181" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M188 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="188" cy="238.92" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="188" cy="277.08" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="183" y="359.18" width="10" height="49.82" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >AUG 2021</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >1.28%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >0.22%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+106 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-28.05s">
+    <rect x="195" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M202 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="202" cy="235.68" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="202" cy="276.36" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="197" y="355.89" width="10" height="53.11" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >SEPT 2021</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >1.37%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >0.24%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+113 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-27.50s">
+    <rect x="209" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M216 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="216" cy="228.12" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="216" cy="270.96" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="211" y="353.07" width="10" height="55.93" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >OCT 2021</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >1.58%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >0.39%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+119 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-26.95s">
+    <rect x="223" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M230 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="230" cy="228.84" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="230" cy="266.64" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="225" y="359.65" width="10" height="49.349999999999994" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >NOV 2021</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >1.56%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >0.51%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+105 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-26.40s">
+    <rect x="237" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M244 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="244" cy="232.08" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="244" cy="260.52" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="239" y="371.87" width="10" height="37.129999999999995" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >DEC 2021</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >1.47%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >0.68%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+79 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-25.85s">
+    <rect x="251" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M258 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="258" cy="221.64" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="258" cy="249.72" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="253" y="372.34" width="10" height="36.66" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >JAN 2022</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >1.76%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >0.98%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+78 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-25.30s">
+    <rect x="265" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M272 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="272" cy="215.52" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="272" cy="233.16" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="267" y="385.97" width="10" height="23.029999999999998" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >FEB 2022</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >1.93%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >1.44%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+49 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-24.75s">
+    <rect x="279" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M286 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="286" cy="208.32" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="286" cy="216.24" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="281" y="398.66" width="10" height="10.34" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >MAR 2022</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >2.13%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >1.91%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+22 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-24.20s">
+    <rect x="293" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M300 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="300" cy="186" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="300" cy="193.56" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="295" y="399.13" width="10" height="9.87" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >APR 2022</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >2.75%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >2.54%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+21 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-23.65s">
+    <rect x="307" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M314 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="314" cy="180.6" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="314" cy="190.68" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="309" y="395.84" width="10" height="13.16" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >MAY 2022</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >2.90%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >2.62%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+28 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-23.10s">
+    <rect x="321" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M328 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="328" cy="171.96" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="328" cy="177" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="323" y="402.42" width="10" height="6.58" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >JUN 2022</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >3.14%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >3.00%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+14 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-22.55s">
+    <rect x="335" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M342 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="342" cy="180.6" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="342" cy="175.56" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="337" y="409" width="10" height="6.58" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >JUL 2022</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >2.90%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >3.04%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-14 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-22.00s">
+    <rect x="349" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M356 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="356" cy="180.6" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="356" cy="168" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="351" y="409" width="10" height="16.45" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >AUG 2022</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >2.90%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >3.25%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-35 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-21.45s">
+    <rect x="363" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M370 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="370" cy="158.28" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="370" cy="146.04" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="365" y="409" width="10" height="15.979999999999999" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >SEPT 2022</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >3.52%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >3.86%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-34 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-20.90s">
+    <rect x="377" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M384 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="384" cy="141.72" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="384" cy="127.32" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="379" y="409" width="10" height="18.799999999999997" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >OCT 2022</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >3.98%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.38%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-40 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-20.35s">
+    <rect x="391" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M398 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="398" cy="144.96" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="398" cy="123" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="393" y="409" width="10" height="28.669999999999998" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >NOV 2022</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >3.89%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.50%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-61 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-19.80s">
+    <rect x="405" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M412 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="412" cy="154.68" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="412" cy="130.56" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="407" y="409" width="10" height="31.49" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >DEC 2022</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >3.62%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.29%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-67 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-19.25s">
+    <rect x="419" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M426 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="426" cy="157.92" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="426" cy="133.44" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="421" y="409" width="10" height="31.959999999999997" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >JAN 2023</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >3.53%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.21%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-68 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-18.70s">
+    <rect x="433" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M440 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="440" cy="150" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="440" cy="121.92" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="435" y="409" width="10" height="36.66" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >FEB 2023</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >3.75%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.53%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-78 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-18.15s">
+    <rect x="447" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M454 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="454" cy="153.24" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="454" cy="130.2" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="449" y="409" width="10" height="30.08" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >MAR 2023</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >3.66%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.30%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-64 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-17.60s">
+    <rect x="461" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M468 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="468" cy="160.44" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="468" cy="140.28" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="463" y="409" width="10" height="26.32" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >APR 2023</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >3.46%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.02%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-56 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-17.05s">
+    <rect x="475" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M482 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="482" cy="156.48" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="482" cy="136.32" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="477" y="409" width="10" height="26.32" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >MAY 2023</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >3.57%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.13%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-56 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-16.50s">
+    <rect x="489" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M496 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="496" cy="150" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="496" cy="117.96" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="491" y="409" width="10" height="41.83" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >JUN 2023</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >3.75%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.64%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-89 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-15.95s">
+    <rect x="503" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M510 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="510" cy="144.6" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="510" cy="111.12" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="505" y="409" width="10" height="43.71" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >JUL 2023</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >3.90%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.83%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-93 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-15.40s">
+    <rect x="517" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M524 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="524" cy="134.88" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="524" cy="108.6" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="519" y="409" width="10" height="34.309999999999995" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >AUG 2023</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.17%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.90%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-73 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-14.85s">
+    <rect x="531" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M538 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="538" cy="127.32" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="538" cy="104.28" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="533" y="409" width="10" height="30.08" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >SEPT 2023</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.38%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >5.02%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-64 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-14.30s">
+    <rect x="545" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M552 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="552" cy="112.2" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="552" cy="102.48" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="547" y="409" width="10" height="12.69" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >OCT 2023</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.80%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >5.07%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-27 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-13.75s">
+    <rect x="559" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M566 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="566" cy="123" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="566" cy="109.32" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="561" y="409" width="10" height="17.86" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >NOV 2023</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.50%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.88%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-38 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-13.20s">
+    <rect x="573" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M580 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="580" cy="140.28" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="580" cy="124.44" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="575" y="409" width="10" height="20.68" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >DEC 2023</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.02%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.46%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-44 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-12.65s">
+    <rect x="587" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M594 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="594" cy="138.84" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="594" cy="129.48" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="589" y="409" width="10" height="12.219999999999999" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >JAN 2024</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.06%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.32%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-26 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-12.10s">
+    <rect x="601" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M608 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="608" cy="133.44" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="608" cy="121.56" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="603" y="409" width="10" height="15.51" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >FEB 2024</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.21%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.54%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-33 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-11.55s">
+    <rect x="615" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M622 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="622" cy="133.44" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="622" cy="119.76" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="617" y="409" width="10" height="17.86" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >MAR 2024</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.21%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.59%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-38 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-11.00s">
+    <rect x="629" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M636 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="636" cy="121.56" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="636" cy="109.68" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="631" y="409" width="10" height="15.51" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >APR 2024</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.54%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.87%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-33 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-10.45s">
+    <rect x="643" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M650 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="650" cy="123.72" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="650" cy="110.04" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="645" y="409" width="10" height="17.86" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >MAY 2024</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.48%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.86%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-38 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-9.90s">
+    <rect x="657" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M664 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="664" cy="129.84" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="664" cy="114.36" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="659" y="409" width="10" height="20.209999999999997" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >JUN 2024</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.31%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.74%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-43 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-9.35s">
+    <rect x="671" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M678 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="678" cy="132" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="678" cy="123" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="673" y="409" width="10" height="11.75" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >JUL 2024</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.25%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.50%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-25 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-8.80s">
+    <rect x="685" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M692 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="692" cy="145.68" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="692" cy="142.08" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="687" y="409" width="10" height="4.699999999999999" fill="#ff907c"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >AUG 2024</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >3.87%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >3.97%</text>
+    <text x="1008" y="397" font-size="40" fill="#ff907c" text-anchor="start" >-10 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#ff907c" text-anchor="start" letter-spacing="2">INVERTED</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-8.25s">
+    <rect x="699" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M706 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="706" cy="151.08" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="706" cy="154.68" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="701" y="404.3" width="10" height="4.699999999999999" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >SEPT 2024</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >3.72%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >3.62%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+10 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-7.70s">
+    <rect x="713" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M720 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="720" cy="137.4" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="720" cy="142.08" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="715" y="402.89" width="10" height="6.109999999999999" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >OCT 2024</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.10%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >3.97%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+13 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-7.15s">
+    <rect x="727" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M734 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="734" cy="128.04" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="734" cy="131.64" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="729" y="404.3" width="10" height="4.699999999999999" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >NOV 2024</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.36%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.26%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+10 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-6.60s">
+    <rect x="741" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M748 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="748" cy="126.96" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="748" cy="132.72" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="743" y="401.48" width="10" height="7.52" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >DEC 2024</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.39%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.23%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+16 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-6.05s">
+    <rect x="755" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M762 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="762" cy="118.32" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="762" cy="131.28" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="757" y="392.08" width="10" height="16.919999999999998" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >JAN 2025</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.63%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.27%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+36 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-5.50s">
+    <rect x="769" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M776 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="776" cy="124.8" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="776" cy="133.44" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="771" y="397.72" width="10" height="11.28" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >FEB 2025</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.45%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >4.21%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+24 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-4.95s">
+    <rect x="783" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M790 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="790" cy="130.92" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="790" cy="142.08" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="785" y="394.43" width="10" height="14.569999999999999" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >MAR 2025</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.28%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >3.97%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+31 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-4.40s">
+    <rect x="797" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M804 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="804" cy="130.92" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="804" cy="148.92" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="799" y="385.5" width="10" height="23.5" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >APR 2025</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.28%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >3.78%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+50 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-3.85s">
+    <rect x="811" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M818 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="818" cy="125.88" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="818" cy="143.88" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="813" y="385.5" width="10" height="23.5" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >MAY 2025</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.42%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >3.92%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+50 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-3.30s">
+    <rect x="825" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M832 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="832" cy="127.32" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="832" cy="144.96" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="827" y="385.97" width="10" height="23.029999999999998" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >JUN 2025</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.38%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >3.89%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+49 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-2.75s">
+    <rect x="839" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M846 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="846" cy="126.96" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="846" cy="145.32" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="841" y="385.03" width="10" height="23.97" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >JUL 2025</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.39%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >3.88%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+51 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-2.20s">
+    <rect x="853" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M860 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="860" cy="131.64" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="860" cy="151.8" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="855" y="382.68" width="10" height="26.32" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >AUG 2025</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.26%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >3.70%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+56 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-1.65s">
+    <rect x="867" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M874 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="874" cy="136.68" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="874" cy="156.48" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="869" y="383.15" width="10" height="25.849999999999998" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >SEPT 2025</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.12%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >3.57%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+55 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-1.10s">
+    <rect x="881" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M888 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="888" cy="138.84" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="888" cy="158.28" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="883" y="383.62" width="10" height="25.38" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >OCT 2025</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.06%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >3.52%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+54 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="0" style="animation-delay:-0.55s">
+    <rect x="895" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M902 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="902" cy="137.76" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="902" cy="157.2" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="897" y="383.62" width="10" height="25.38" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >NOV 2025</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.09%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >3.55%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+54 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+<g class="frame" opacity="1" style="animation-delay:0.00s">
+    <rect x="909" y="87" width="14" height="375" fill="#fff" opacity=".08"/>
+    <path d="M916 87V463" stroke="#d8e3e7" opacity=".75" stroke-width="1.6"/>
+    <circle cx="916" cy="135.96" r="6.5" fill="#89e4d4" stroke="#0d1419" stroke-width="2"/>
+    <circle cx="916" cy="159" r="6.5" fill="#ffcb70" stroke="#0d1419" stroke-width="2"/>
+    <rect x="911" y="378.92" width="10" height="30.08" fill="#89e4d4"/>
+    <text x="1008" y="61" font-size="26" fill="#eff4f3" text-anchor="start" >DEC 2025</text>
+    <text x="1008" y="160" font-size="44" fill="#89e4d4" text-anchor="start" >4.14%</text>
+    <text x="1008" y="254" font-size="44" fill="#ffcb70" text-anchor="start" >3.50%</text>
+    <text x="1008" y="397" font-size="40" fill="#89e4d4" text-anchor="start" >+64 bp</text>
+    <text x="1008" y="444" font-size="19" fill="#89e4d4" text-anchor="start" letter-spacing="2">POSITIVE</text>
+  </g>
+</svg>

@@ -1,14 +1,27 @@
 <img src="./assets/sessions.svg" width="100%" alt="Efe Arda Arıç · Software development and financial data. Regular trading sessions in Tokyo, Istanbul, London and New York on 16 December 2026, shown in UTC." />
 
-I build mobile apps, games and web tools. I’m drawn to problems where timing changes the answer, from deciding when to expand a rail network to finding the half hour when three exchanges are open at once.
+I build mobile apps and strategy games. Here I use JavaScript to explore two questions about markets. When do trading hours overlap, and when do short-term bonds yield more than long-term ones?
 
-**Market hours, in code** · On 16 December 2026, Istanbul, London and New York share a trading window from **14:30 to 15:00 UTC**. The animation replays that day. [The JavaScript behind it](./sessions.mjs) converts local sessions to UTC for any weekday, including Tokyo’s lunch break and daylight saving changes.
+[**Market clock**](./sessions.mjs) · The header replays 16 December 2026. Istanbul, London and New York overlap for 30 minutes, from **14:30 to 15:00 UTC**.
+
+<img src="./assets/yields.svg" width="100%" alt="U.S. Treasury monthly yields, 2021–2025. The 10-year yield fell below the 2-year yield for 26 months, from July 2022 through August 2024." />
+
+**Reading the spread** · The coral bars mark the 26 months when the two-year yield exceeded the ten-year yield. The gap was widest in July 2023, at **93 basis points**.
+
+[Chart code](./yields.mjs) · [Monthly data](./data/treasuries.csv) · Federal Reserve via FRED [GS2](https://fred.stlouisfed.org/series/GS2) / [GS10](https://fred.stlouisfed.org/series/GS10)
+
+<details>
+<summary>Run the charts locally with Node.js</summary>
 
 ```sh
 node sessions.mjs 2026-12-16
+node sessions.mjs 2026-12-16 --svg > clock.svg
+node yields.mjs > treasuries.svg
 ```
 
-<sub>Standard equity sessions only. The script skips weekends and does not check exchange holidays or early closes.</sub>
+The clock handles daylight saving time and Tokyo’s lunch break. It skips weekends and assumes regular hours on weekdays. Holidays and early closes are excluded from the model. The Treasury replay uses monthly averages from January 2021 through December 2025.
+
+</details>
 
 ### Selected work
 
