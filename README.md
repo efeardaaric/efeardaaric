@@ -1,15 +1,24 @@
-## Efe Arda Arıç
+<img src="./assets/sessions.svg" width="100%" alt="Efe Arda Arıç · Software development and financial data. Regular trading sessions in Tokyo, Istanbul, London and New York on 16 December 2026, shown in UTC." />
 
-I build mobile apps, games and web tools. I like working on the moment when a lot of information has to fit on a small screen.
+I build mobile apps, games and web tools. I’m drawn to problems where timing changes the answer, from deciding when to expand a rail network to finding the half hour when three exchanges are open at once.
 
-In **Metro Tycoon**, that means showing how a new station changes a city. In **Careerly**, it means helping someone see which parts of their CV match a job description.
+**Market hours, in code** · On 16 December 2026, Istanbul, London and New York share a trading window from **14:30 to 15:00 UTC**. The animation replays that day. [The JavaScript behind it](./sessions.mjs) converts local sessions to UTC for any weekday, including Tokyo’s lunch break and daylight saving changes.
 
-### Selected projects
+```sh
+node sessions.mjs 2026-12-16
+```
 
-| Project | What it does | Built with |
-| :--- | :--- | :--- |
-| [**Metro Tycoon: Türkiye**](https://github.com/efeardaaric/MetroGame) | Plan rail networks in Istanbul, Ankara and Izmir while balancing passenger demand, debt and elections. | Godot |
-| [**Drective Interactive**](https://github.com/efeardaaric/DrectiveWebProject) | A studio site for games, web projects and app support. The [redesign](https://github.com/efeardaaric/Drective_New_Site) adds Turkish and English versions. | Next.js, TypeScript |
-| [**Careerly**](https://github.com/efeardaaric/Careerly) | Compare a CV with a job listing, spot missing skills and export a revised PDF in English or Turkish. | Flutter, FastAPI |
-| [**Nool**](https://github.com/efeardaaric/Nool) | Explore nearby hotspots, share video and chat with other users. | Flutter, Supabase |
-| [**Game Store**](https://github.com/efeardaaric/Eneba_Project) | Find games even with a misspelled title, browse the catalog and build a cart. | React, Express, SQLite |
+<sub>Standard equity sessions only. The script skips weekends and does not check exchange holidays or early closes.</sub>
+
+### Selected work
+
+| Repository | What you can do | My commits |
+| :--- | :--- | :---: |
+| [**Metro Tycoon**](https://github.com/efeardaaric/MetroGame) | Build rail networks across three Turkish cities and balance demand against debt. · `Godot` | ![9](./assets/commits-9.svg) |
+| [**Drective Interactive**](https://github.com/efeardaaric/DrectiveWebProject) | Explore the studio’s games, web projects and app support pages. · `Next.js` | ![6](./assets/commits-6.svg) |
+| [**Careerly**](https://github.com/efeardaaric/Careerly) | Compare a CV with a job posting and export a tailored PDF. · `Flutter` `FastAPI` | ![5](./assets/commits-5.svg) |
+| [**Drective redesign**](https://github.com/efeardaaric/Drective_New_Site) | Preview upcoming projects in English and Turkish. · `TypeScript` | ![5](./assets/commits-5.svg) |
+| [**Nool**](https://github.com/efeardaaric/Nool) | Find local hotspots, share videos and chat. · `Flutter` `Supabase` | ![4](./assets/commits-4.svg) |
+| [**Game Store**](https://github.com/efeardaaric/Eneba_Project) | Search a game catalog even when you misspell the title. · `React` `SQLite` | ![4](./assets/commits-4.svg) |
+
+<sub>33 commits attributed to my account across these six public repositories on their default branches, as of 22 December 2026.</sub>
