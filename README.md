@@ -1,27 +1,15 @@
-### Hi, I'm Efe Arda Arıç 
-**Mobile Developer** | **ML Enthusiast** | **Indie Game Hobbyist**
+## Efe Arda Arıç
 
-I build mobile apps with a focus on clean design and smooth user experience.  
-Lately, I've been diving into **machine learning**, exploring how data and code come together.
+I build mobile apps, games and web tools. I like working on the moment when a lot of information has to fit on a small screen.
 
-On the side, I like to experiment with mobile game development —  
-and yes, I enjoy hiding a few easter eggs here and there.
+In **Metro Tycoon**, that means showing how a new station changes a city. In **Careerly**, it means helping someone see which parts of their CV match a job description.
 
+### Selected projects
 
-
----
-
-📬 **Let’s connect and build something great.**  
-Take a look around — some projects may surprise you.
-
-<p align="center">
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHhyd3c5dmFiOXcwbHl5amE0eGV5dHZ5cDgxdDZhbDN4amMyeXlhdCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/iMlxBLNcvorRCMyNoi/giphy.gif" width="220" height="220"/>
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExOTVlMnVzeXRhOWMzbHhqd3JncGFqbzE5dDNjYmg2YWp2OW44ODV3cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/hr216HOgDKL0dri3cD/giphy.gif" width="220" height="220"/>
-</p>
-
-<p align="center">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMmhvODNqMmlnaTFobDNsOW9lOXBvb2VqemVrc3VpYnpucnVhYnFxNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/wZwRL2iqmV5S0/giphy.gif" width="220" height="220"/>
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2s2Z2Z3NmNrdnp5eGZscncwNHVjZm5wNXkxNjloNXpkb25ydzk4cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/5XPb0FvIqylqg/giphy.gif" width="220" height="220"/>
-</p>
-
-
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| [**Metro Tycoon: Türkiye**](https://github.com/efeardaaric/MetroGame) | Plan rail networks in Istanbul, Ankara and Izmir while balancing passenger demand, debt and elections. | Godot |
+| [**Drective Interactive**](https://github.com/efeardaaric/DrectiveWebProject) | A studio site for games, web projects and app support. The [redesign](https://github.com/efeardaaric/Drective_New_Site) adds Turkish and English versions. | Next.js, TypeScript |
+| [**Careerly**](https://github.com/efeardaaric/Careerly) | Compare a CV with a job listing, spot missing skills and export a revised PDF in English or Turkish. | Flutter, FastAPI |
+| [**Nool**](https://github.com/efeardaaric/Nool) | Explore nearby hotspots, share video and chat with other users. | Flutter, Supabase |
+| [**Game Store**](https://github.com/efeardaaric/Eneba_Project) | Find games even with a misspelled title, browse the catalog and build a cart. | React, Express, SQLite |
